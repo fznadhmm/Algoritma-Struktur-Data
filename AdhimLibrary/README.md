@@ -11,6 +11,11 @@ AdhimLibrary/
 ├── REPORT.md                        <- Laporan teknis Final Project
 ├── .gitignore
 ├── adhimlibrary.jar                 <- Library siap pakai (kompatibel Java 8+)
+├── Laporan/                         <- Laporan MIMSE 2026 & Documentation and Technical Report Final Project
+│   ├── F1D02510113_DocumentationANDTechnicalReport.docx
+│   ├── F1D02510113_DocumentationANDTechnicalReport.pdf
+│   ├── F1D02510113_reportMIMSE2026.docx              
+│   └── F1D02510113_reportMIMSE2026.pdf
 ├── linkedlist/
 │   └── AdhimLinkedList.java         <- Doubly linked list generik
 ├── stack/
@@ -96,5 +101,5 @@ Demo lainnya: `MainLinkedList`, `MainStack`, `MainQueue`, `MainSort`, `MainTree`
 ## Dokumentasi & Laporan
 
 - [API.md](API.md) — Spesifikasi ADT, method publik, dan kompleksitas setiap kelas.
-- [REPORT.md](REPORT.md) — Laporan teknis Final Project (desain, hasil uji `27 PASS / 0 FAIL`, benchmark, evaluasi, keterbatasan).
-- **MIMSE Report** — *(letakkan file/tautan laporan MIMSE di sini sebelum submit ke GitHub).*
+- [MIMSE 2026 Report](https://github.com/fznadhmm/Algoritma-Struktur-Data/blob/main/AdhimLibrary/Laporan/F1D02510113_reportMIMSE2026.pdf) — Laporan Kegiatan MIMSE 2026
+- [Technical Report](https://github.com/fznadhmm/Algoritma-Struktur-Data/blob/main/AdhimLibrary/Laporan/F1D02510113_DocumentationANDTechnicalReport.pdf) — Berisi Dokumentasi dan Laporan Teknis dari Final Project Library ADT
