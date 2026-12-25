@@ -2,7 +2,6 @@ package StackInfix;
 
 public class InfixConverter {
 
-    // Helper method for operator precedence
     private static int getPrecedence(char op) {
         switch (op) {
             case '+':
@@ -27,13 +26,11 @@ public class InfixConverter {
         while (i < length) {
             char symbol = inputExpr.charAt(i);
 
-            // Skip spaces
             if (symbol == ' ') {
                 i++;
                 continue;
             }
 
-            // If symbol is a digit number
             if (Character.isDigit(symbol)) {
                 String numberBuffer = "";
                 while (i < length && Character.isDigit(inputExpr.charAt(i))) {
@@ -43,18 +40,15 @@ public class InfixConverter {
                 postfixResult = postfixResult + numberBuffer + " ";
                 continue;
             } 
-            // If symbol is opening parenthesis '('
             else if (symbol == '(') {
                 stack.push(String.valueOf(symbol));
             } 
-            // If symbol is closing parenthesis ')'
             else if (symbol == ')') {
                 while (!stack.isEmpty() && !stack.peek().equals("(")) {
                     postfixResult = postfixResult + stack.pop() + " ";
                 }
-                stack.pop(); // Pop '('
+                stack.pop(); 
             } 
-            // If symbol is an operator
             else {
                 while (!stack.isEmpty() && getPrecedence(stack.peek().charAt(0)) >= getPrecedence(symbol)) {
                     postfixResult = postfixResult + stack.pop() + " ";
@@ -64,7 +58,6 @@ public class InfixConverter {
             i++;
         }
 
-        // Pop all remaining operators
         while (!stack.isEmpty()) {
             postfixResult = postfixResult + stack.pop() + " ";
         }

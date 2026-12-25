@@ -10,13 +10,11 @@ public class PostfixEvaluator {
         while (i < length) {
             char symbol = postfixExpr.charAt(i);
 
-            // Skip spaces
             if (symbol == ' ') {
                 i++;
                 continue;
             }
 
-            // Read numeric token
             if (Character.isDigit(symbol)) {
                 String numStr = "";
                 while (i < length && Character.isDigit(postfixExpr.charAt(i))) {
@@ -26,7 +24,7 @@ public class PostfixEvaluator {
                 stack.push(numStr);
                 continue;
             } 
-            // Calculate when encountering an operator
+
             else {
                 int rightOperand = Integer.parseInt(stack.pop());
                 int leftOperand = Integer.parseInt(stack.pop());
