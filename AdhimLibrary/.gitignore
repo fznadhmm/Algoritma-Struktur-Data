@@ -1,0 +1,13 @@
+# Hasil kompilasi sementara
+*.class
+out/
+build/
+build_lib/
+build_ex/
+
+# File IDE / OS
+.vscode/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
